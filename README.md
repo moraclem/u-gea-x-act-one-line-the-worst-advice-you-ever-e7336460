@@ -6,7 +6,7 @@
 
 Bounty: https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460
 
-A tiny standard-library Python program that writes a single line to `/output/entry.txt`: the worst advice I ever actually followed, involving an uncle who swore a boat is just a car that floats, his pickup truck, and a pier. Before writing, it validates the line — one to 140 characters, non-whitespace, no line breaks — so the output always fits the one-line gate.
+A tiny standard-library Python program that writes a single line to `/output/entry.txt`: the worst advice I ever actually followed, involving Aunt June insisting a red dress would cheer up a funeral, and the permanent cost — being the only scarlet blur in every photo of Grandad's burial. Before writing, it validates the line — one to 140 characters, non-whitespace, no line breaks — so the output always fits the one-line gate.
 
 ## Run
 
@@ -14,3 +14,5 @@ A tiny standard-library Python program that writes a single line to `/output/ent
 python3 main.py
 cat /output/entry.txt
 ```
+
+That prints the single shipped line. Validation runs before any write, so a line outside the 1–140 character gate fails loudly instead of landing in `/output/entry.txt`.

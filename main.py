@@ -1,10 +1,14 @@
-"""Write one line about the worst advice ever actually followed."""
+"""Write one line about the worst advice ever actually followed.
+
+The hook is Aunt June's funeral fashion advice and the permanent
+photographic cost of taking it: one scarlet blur in every burial photo.
+"""
 
 import os
 
 LINE = (
-    'Uncle Ray said "a boat is just a car that floats," so I drove his '
-    "pickup off the pier — it floated for exactly nine seconds."
+    'Aunt June said "wear the red dress, funerals need cheering up," '
+    "so I'm the only scarlet blur in every photo of Grandad's burial."
 )
 
 
